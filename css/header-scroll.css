@@ -1,0 +1,6 @@
+.navbar .navbar-brand{display:flex;align-items:center;gap:10px}
+.navbar .navbar-brand img{display:none}
+.navbar .navbar-brand:before{content:"";display:block;width:42px;height:42px;flex:none;background:url('../assets/cross-white.png') center/contain no-repeat}
+.navbar.scrolled{background:#082f43!important;box-shadow:0 3px 18px rgba(0,0,0,.22)}
+.navbar.scrolled .navbar-brand{font-size:0!important;width:48px;height:48px;justify-content:center;gap:0}
+.navbar.scrolled .navbar-brand b{display:none}
